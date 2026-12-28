@@ -3,113 +3,153 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LUMIÈRE — Beauty &amp; Nails</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>Estetica Serena — Colleferro | Unghie, viso e ceretta</title>
+<meta name="description" content="Estetica Serena a Colleferro: semipermanente, ricostruzione unghie, trattamenti viso e ceretta. Prenota su WhatsApp.">
 <style>
-:root{--bg:#fbf6f1;--panel:#ffffff;--ink:#2e2226;--muted:#8a767c;--rose:#c48b9a;--gold:#b98a4e;--line:rgba(46,34,38,.1)}
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.55}
-a{color:inherit;text-decoration:none}
-.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:28px 22px 44px;position:relative;background:radial-gradient(820px 480px at 88% 6%,rgba(196,139,154,.42),transparent 62%),radial-gradient(620px 420px at 4% 30%,rgba(185,138,78,.22),transparent 60%),linear-gradient(180deg,#fdf9f5,#f7ece4 94%)}
-.top{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:22px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
-.logo{font-family:'Cormorant Garamond',serif;font-size:32px;letter-spacing:.3em;color:var(--ink)}
-.logo span{color:var(--rose)}
-.kicker{color:var(--gold);letter-spacing:.32em;text-transform:uppercase;font-size:12px;font-weight:700;margin-bottom:12px}
-h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(56px,15vw,124px);line-height:.95}
-h1 em{font-style:italic;color:var(--rose)}
-.sub{max-width:520px;color:var(--muted);margin:18px 0 28px;font-size:17px}
-.cta{display:inline-flex;align-items:center;gap:10px;background:#25d366;color:#08130b;font-weight:700;padding:16px 26px;border-radius:999px;font-size:16px}
-.cta2{display:inline-flex;margin-left:10px;padding:15px 24px;border:1px solid var(--line);border-radius:999px;font-weight:600;background:rgba(255,255,255,.6)}
-.stars{margin-top:22px;color:var(--gold);letter-spacing:.1em}
-.stars small{color:var(--muted);letter-spacing:0}
-section{padding:64px 22px;max-width:1080px;margin:0 auto}
-h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(42px,9vw,66px);line-height:1.02;margin-bottom:8px}
-.lead{color:var(--muted);max-width:580px;margin-bottom:34px}
-.service{display:flex;justify-content:space-between;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
-.service b{font-size:18px}
-.service p{color:var(--muted);font-size:14px;margin-top:3px;max-width:500px}
-.price{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:600;color:var(--rose);white-space:nowrap}
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.tile{border-radius:18px;min-height:230px;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid var(--line)}
-.tile b{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:600}
-.tile p{color:rgba(46,34,38,.62);font-size:14px}
-.g1{background:radial-gradient(circle at 28% 18%,rgba(255,255,255,.85),transparent 45%),linear-gradient(150deg,#f3d9de,#e3b3bf)}
-.g2{background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.8),transparent 42%),linear-gradient(150deg,#f6e7d7,#e8cba3)}
-.g3{background:radial-gradient(circle at 24% 80%,rgba(255,255,255,.75),transparent 46%),linear-gradient(150deg,#eadcf0,#cbb2d9)}
-.g4{background:radial-gradient(circle at 82% 78%,rgba(255,255,255,.8),transparent 44%),linear-gradient(150deg,#f9e3e0,#eab9ae)}
-.reviews{display:grid;gap:14px}
-.review{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 10px 30px rgba(196,139,154,.1)}
-.review .stars{margin:0 0 10px}
-.review small{color:var(--muted)}
-.info{display:grid;gap:14px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
-.card h3{font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
-.card p{color:var(--muted)}
-.final{text-align:center;padding:84px 22px;background:radial-gradient(800px 420px at 50% 0%,rgba(196,139,154,.38),transparent 65%),linear-gradient(180deg,#fbf6f1,#f4e4da)}
-.final h2{font-size:clamp(48px,12vw,86px)}
-footer{padding:26px 22px;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
-@media(min-width:760px){.gallery{grid-template-columns:repeat(4,1fr)}.reviews,.info{grid-template-columns:1fr 1fr 1fr}}
+  body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#333;background:#fdfaf7;line-height:1.55}
+  .wrap{max-width:860px;margin:0 auto;padding:0 18px}
+  header{background:#fff;border-bottom:1px solid #eadfd6}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;flex-wrap:wrap;gap:8px}
+  .logo{font-family:Georgia,serif;font-size:26px;color:#7a4a56}
+  .logo small{display:block;font-family:Arial,sans-serif;font-size:12px;color:#8a7a72;letter-spacing:.08em}
+  nav a{color:#7a4a56;text-decoration:none;margin-left:16px;font-size:15px}
+  .hero{padding:34px 0 10px}
+  h1{font-family:Georgia,serif;font-weight:normal;font-size:34px;line-height:1.25;margin:0 0 12px;color:#4a333a}
+  h2{font-family:Georgia,serif;font-weight:normal;font-size:26px;color:#4a333a;margin:38px 0 12px}
+  .btn{display:inline-block;background:#25a35a;color:#fff;text-decoration:none;padding:12px 20px;border-radius:6px;font-weight:bold;margin:8px 0}
+  .note{background:#f7efe8;border:1px solid #eadfd6;border-radius:6px;padding:14px 16px;margin:18px 0}
+  img.photo{width:100%;border-radius:6px;display:block}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  @media(max-width:640px){.cols{grid-template-columns:1fr}h1{font-size:28px}}
+  table{width:100%;border-collapse:collapse;background:#fff}
+  td{padding:10px 12px;border-bottom:1px solid #f0e6dd;vertical-align:top}
+  td.price{text-align:right;white-space:nowrap;font-weight:bold;color:#7a4a56}
+  td small{color:#8a7a72;display:block}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .gallery img{width:100%;height:170px;object-fit:cover;border-radius:6px}
+  @media(max-width:640px){.gallery{grid-template-columns:1fr 1fr}}
+  form{background:#fff;border:1px solid #eadfd6;border-radius:6px;padding:18px}
+  label{display:block;font-size:14px;margin:12px 0 4px}
+  select,input{width:100%;padding:10px;border:1px solid #d8c8bc;border-radius:5px;font-size:16px;box-sizing:border-box;background:#fff}
+  button{width:100%;margin-top:16px;background:#25a35a;color:#fff;border:0;padding:13px;border-radius:6px;font-size:16px;font-weight:bold;cursor:pointer}
+  footer{background:#4a333a;color:#f3e9e4;margin-top:44px;padding:26px 0;font-size:15px}
+  footer a{color:#fff}
 </style>
 </head>
 <body>
-<header class="hero">
-  <div class="top"><div class="logo">LUMIÈRE<span>.</span></div><div>Beauty &amp; Nails</div></div>
-  <p class="kicker">Unghie · Estetica · Benessere</p>
-  <h1>La bellezza,<br><em>con cura.</em></h1>
-  <p class="sub">Manicure impeccabile, trattamenti viso e un'ora tutta per te. Prenota in 10 secondi su WhatsApp e rilassati: al resto pensiamo noi.</p>
-  <div><a class="cta" href="https://wa.me/390000000000?text=Ciao!%20Vorrei%20prenotare%20un%20appuntamento">💬 Prenota su WhatsApp</a><a class="cta2" href="#servizi">Vedi i servizi</a></div>
-  <p class="stars">★★★★★ <small>5,0 · 280 recensioni Google</small></p>
+<header>
+  <div class="wrap">
+    <div class="logo">Estetica Serena<small>COLLEFERRO · DAL 2012</small></div>
+    <nav>
+      <a href="#servizi">Servizi e prezzi</a>
+      <a href="#foto">Foto</a>
+      <a href="#prenota">Prenota</a>
+      <a href="#dove">Dove siamo</a>
+    </nav>
+  </div>
 </header>
 
-<section id="servizi">
-  <p class="kicker">Listino</p><h2>Servizi &amp; prezzi</h2>
-  <p class="lead">Prezzi chiari e prodotti professionali. Ogni trattamento include consulenza gratuita su forma, colore e cura a casa.</p>
-  <div class="service"><div><b>Semipermanente</b><p>Manicure completa, colore a scelta tra oltre 200 tonalità, finitura lucida o matte.</p></div><div class="price">25 €</div></div>
-  <div class="service"><div><b>Ricostruzione unghie</b><p>Allungamento in gel o acrilico, forma su misura e colore incluso.</p></div><div class="price">45 €</div></div>
-  <div class="service"><div><b>Refill / ritocco</b><p>Riempimento della ricrescita con cambio colore, consigliato ogni 3–4 settimane.</p></div><div class="price">35 €</div></div>
-  <div class="service"><div><b>Nail art</b><p>Decorazioni a mano libera, french, baby boomer, effetti speciali.</p></div><div class="price">da 5 €</div></div>
-  <div class="service"><div><b>Pedicure estetico</b><p>Bagno rilassante, cura completa del piede e semipermanente incluso.</p></div><div class="price">35 €</div></div>
-  <div class="service"><div><b>Trattamento viso</b><p>Pulizia profonda, maschera su misura e massaggio rilassante.</p></div><div class="price">50 €</div></div>
-  <div class="service"><div><b>Ceretta completa</b><p>Cera delicata per pelli sensibili, gambe e inguine.</p></div><div class="price">30 €</div></div>
-</section>
+<main class="wrap">
+  <section class="hero">
+    <h1>Unghie, viso e ceretta a Colleferro, su appuntamento.</h1>
+    <p>Siamo Serena e Marta. Il centro è in Via Latina 18, a due minuti dalla stazione. Lavoriamo solo su appuntamento, così non aspetti in sala: scrivici su WhatsApp e ti confermiamo l'orario in giornata.</p>
+    <a class="btn" href="https://wa.me/393330000000?text=Ciao%2C%20vorrei%20prenotare%20un%20appuntamento" target="_blank" rel="noopener">Prenota su WhatsApp</a>
+    <div class="note"><strong>Orari:</strong> martedì–venerdì 9:00–19:00 · sabato 9:00–17:00 · domenica e lunedì chiuso.<br>
+    Per semipermanente e ricostruzione, se puoi, prenota con 2–3 giorni di anticipo: il sabato si riempie in fretta.</div>
+    <img class="photo" src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1200&q=80" alt="Manicure con smalto semipermanente">
+  </section>
 
-<section>
-  <p class="kicker">I nostri lavori</p><h2>Gallery</h2>
-  <p class="lead">Una selezione dei lavori più richiesti — le foto reali delle clienti si caricano qui, sempre con il loro permesso.</p>
+  <h2 id="servizi">Servizi e prezzi</h2>
+  <table>
+    <tr><td>Manicure con semipermanente<small>Limatura, cuticole, colore a scelta. Circa 45 minuti.</small></td><td class="price">25,00 €</td></tr>
+    <tr><td>Ricostruzione in gel<small>Allungamento con cartina, forma a scelta.</small></td><td class="price">45,00 €</td></tr>
+    <tr><td>Refill gel<small>Entro 4 settimane dalla ricostruzione.</small></td><td class="price">35,00 €</td></tr>
+    <tr><td>Nail art<small>Disegni semplici, french, baby boomer. Prezzo per mano.</small></td><td class="price">da 5,00 €</td></tr>
+    <tr><td>Pedicure estetico<small>Con smalto classico. Semipermanente piedi +10,00 €.</small></td><td class="price">30,00 €</td></tr>
+    <tr><td>Pulizia viso<small>Detersione, vapore, maschera. Circa un'ora.</small></td><td class="price">40,00 €</td></tr>
+    <tr><td>Ceretta gambe complete<small>Inguine escluso.</small></td><td class="price">25,00 €</td></tr>
+    <tr><td>Ceretta baffetti e sopracciglia</td><td class="price">10,00 €</td></tr>
+  </table>
+  <p>Pagamenti in contanti e con carta. Se devi spostare l'appuntamento, avvisaci il giorno prima: nessun problema.</p>
+
+  <h2 id="foto">Qualche lavoro</h2>
   <div class="gallery">
-    <div class="tile g1"><b>Baby Boomer</b><p>Il classico elegante, sempre richiesto.</p></div>
-    <div class="tile g2"><b>Nude &amp; Oro</b><p>Minimal, luminoso, per ogni giorno.</p></div>
-    <div class="tile g3"><b>French Color</b><p>Il french rivisitato a colori.</p></div>
-    <div class="tile g4"><b>Rosso Passione</b><p>Per chi vuole farsi notare.</p></div>
+    <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=700&q=80" alt="Unghie con semipermanente">
+    <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=700&q=80" alt="Manicure in corso">
+    <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=700&q=80" alt="Smalti colorati">
+    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=700&q=80" alt="Trattamento viso">
+    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=700&q=80" alt="Pulizia viso">
+    <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=700&q=80" alt="Interno del centro estetico">
   </div>
-</section>
 
-<section>
-  <p class="kicker">Recensioni</p><h2>Dicono di noi</h2>
-  <div class="reviews">
-    <div class="review"><p class="stars">★★★★★</p><p>«Semipermanente perfetto per tre settimane, senza una scheggiatura. Non cambio più.»</p><small>— Federica R.</small></div>
-    <div class="review"><p class="stars">★★★★★</p><p>«Ricostruzione naturale e resistente, e prenoto sempre su WhatsApp in un minuto.»</p><small>— Martina C.</small></div>
-    <div class="review"><p class="stars">★★★★★</p><p>«Ambiente rilassante e personale dolcissimo. Il trattamento viso è una coccola vera.»</p><small>— Sara L.</small></div>
+  <h2 id="prenota">Prenota</h2>
+  <p>Scegli servizio, giorno e ora: si apre WhatsApp con il messaggio già scritto. Lo invii tu, noi ti rispondiamo con la conferma.</p>
+  <form id="booking">
+    <label for="service">Servizio</label>
+    <select id="service">
+      <option>Manicure con semipermanente — 25,00 €</option>
+      <option>Ricostruzione in gel — 45,00 €</option>
+      <option>Refill gel — 35,00 €</option>
+      <option>Pedicure estetico — 30,00 €</option>
+      <option>Pulizia viso — 40,00 €</option>
+      <option>Ceretta gambe complete — 25,00 €</option>
+      <option>Altro (lo scrivo nel messaggio)</option>
+    </select>
+    <label for="day">Giorno</label>
+    <input type="date" id="day" required>
+    <label for="time">Ora preferita</label>
+    <select id="time">
+      <option>9:00</option><option>10:00</option><option>11:00</option><option>12:00</option>
+      <option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option>
+    </select>
+    <label for="name">Il tuo nome</label>
+    <input type="text" id="name" placeholder="Es. Giulia" autocomplete="name">
+    <button type="submit">Invia la richiesta su WhatsApp</button>
+  </form>
+
+  <h2 id="dove">Dove siamo</h2>
+  <div class="cols">
+    <div>
+      <p><strong>Estetica Serena</strong><br>
+      Via Latina 18, 00034 Colleferro (RM)<br>
+      Tel. <a href="tel:+390697001234">06 9700 1234</a><br>
+      WhatsApp <a href="https://wa.me/393330000000" target="_blank" rel="noopener">333 000 0000</a></p>
+      <p>Parcheggio in Via Latina e nelle vie vicine. Dalla stazione di Colleferro sono circa 5 minuti a piedi.</p>
+    </div>
+    <div>
+      <p><strong>Orari</strong><br>
+      Martedì–venerdì: 9:00–19:00<br>
+      Sabato: 9:00–17:00<br>
+      Domenica e lunedì: chiuso</p>
+    </div>
   </div>
-</section>
+</main>
 
-<section>
-  <p class="kicker">Dove siamo</p><h2>Orari &amp; contatti</h2>
-  <div class="info">
-    <div class="card"><h3>Orari</h3><p>Mar – Ven · 9:00 – 19:00<br>Sabato · 9:00 – 17:00<br>Domenica e lunedì · chiuso</p></div>
-    <div class="card"><h3>Indirizzo</h3><p>Via Roma 12<br>03043 Cassino (FR)<br>Parcheggio a 50 metri</p></div>
-    <div class="card"><h3>Prenota</h3><p>WhatsApp o chiamata:<br><b style="color:var(--ink)">+39 000 000 0000</b><br>Rispondiamo in giornata.</p></div>
+<footer>
+  <div class="wrap">
+    Estetica Serena · Via Latina 18, Colleferro · <a href="https://wa.me/393330000000" target="_blank" rel="noopener">WhatsApp 333 000 0000</a>
   </div>
-</section>
+</footer>
 
-<div class="final">
-  <p class="kicker">Il tuo momento</p>
-  <h2>Pronta a<br>brillare?</h2>
-  <p class="sub" style="margin:16px auto 26px">Un messaggio e l'appuntamento è tuo.</p>
-  <a class="cta" href="https://wa.me/390000000000?text=Ciao!%20Vorrei%20prenotare%20un%20appuntamento">💬 Prenota su WhatsApp</a>
-</div>
-
-<footer>LUMIÈRE Beauty &amp; Nails — sito dimostrativo. Nome, foto, prezzi e contatti si personalizzano per ogni attività.</footer>
+<script>
+// 393330000000 e' un numero segnaposto: va sostituito con il WhatsApp vero della cliente
+// in tutti i link wa.me qui sopra e in questa riga.
+var WHATSAPP_NUMBER = "393330000000";
+document.getElementById("booking").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var service = document.getElementById("service").value;
+  var day = document.getElementById("day").value;
+  var time = document.getElementById("time").value;
+  var name = document.getElementById("name").value.trim();
+  var dateText = day;
+  if (day) {
+    var parts = day.split("-");
+    dateText = parts[2] + "/" + parts[1] + "/" + parts[0];
+  }
+  var text = "Ciao, sono " + (name || "...") + ". Vorrei prenotare: " + service +
+             " il " + dateText + " alle " + time + ". È disponibile?";
+  window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text), "_blank");
+});
+</script>
 </body>
 </html>
